@@ -5656,6 +5656,7 @@
               "https://esfera.audio/errors/invalid-api-key",
               "https://esfera.audio/errors/quota-exhausted",
               "https://esfera.audio/errors/team-not-approved",
+              "https://esfera.audio/errors/terms-required",
               "https://esfera.audio/errors/mode-mismatch",
               "https://esfera.audio/errors/not-found",
               "https://esfera.audio/errors/concurrency-limit",
@@ -6151,6 +6152,10 @@
     "team-not-approved": {
       "status": 403,
       "summary": "This team hasn't been approved for API access yet. Request access in the console."
+    },
+    "terms-required": {
+      "status": 403,
+      "summary": "The key's owner hasn't accepted the current Terms of Service. They sign in at esfera.audio and accept; keys get 30 days from the day new terms start."
     },
     "mode-mismatch": {
       "status": 404,
